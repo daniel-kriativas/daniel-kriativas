@@ -5,10 +5,9 @@
 
 <img src="./banner.gif" width="100%" alt="Daniel Barbosa — Computer Engineering Graduate and Founder of Soluções Kriativas"/>
 
-<br/><br/>
 
 <a href="https://www.solucoeskriativas.com">
-  <img src="https://img.shields.io/badge/Website-C56B16?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  <img src="https://img.shields.io/badge/Website-C56B16?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAMFBMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F9Or7hAAAAAEHRSTlMAESIzRFVmd4iZqrvM3e7%2FdpUBFQAAAMZJREFUeNpjYKAnYN%2BAJqD3FU1gh58ACp%2F1IfcCFAG5AKYnKAKzGRhqkfnMjxgYeAuQBHgLGBiYPzEwMDBCja5lYGBgmM3ovuYuxDkQA%2B333m5zVmBgYGBg4J7AwMCYfecL3ClxAgxMvTcUdjAwMDAwsk01FFS8e5ZdxJZBn%2FECAwMD1%2FJU680W%2F8%2FeKmLguADVYSc4t4nB%2FdwxgetQgeN5ixkYGJhqr%2FtB7GD7ewUiEXsP4kG95zDbciCBUqMAE2BczTBQAACLMDAPYKeQQgAAAABJRU5ErkJggg%3D%3D" alt="Website"/>
 </a>
 <a href="https://www.instagram.com/solucoeskriativas/">
   <img src="https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
@@ -22,7 +21,7 @@
 
 </div>
 
----
+<br></br>
 
 ## About me
 
@@ -30,34 +29,61 @@ I'm a Computer Engineering graduate and developer based in Portugal.
 
 My work is focused on websites, custom software and digital solutions for businesses, mainly through **Soluções Kriativas**.
 
----
+<br></br>
 
 ## Areas of work
 
 <table>
   <tr>
-    <td><b>Web Development</b></td>
-    <td>Websites, responsive interfaces and CMS-based solutions.</td>
-  </tr>
-  <tr>
-    <td><b>Software Development</b></td>
-    <td>Custom applications, internal tools and business-oriented solutions.</td>
-  </tr>
-  <tr>
-    <td><b>E-commerce</b></td>
-    <td>Online stores, structured product presentation and digital sales solutions.</td>
-  </tr>
-  <tr>
-    <td><b>Systems Integration</b></td>
-    <td>REST APIs, automation and integration between services and databases.</td>
-  </tr>
-  <tr>
-    <td><b>IT Solutions</b></td>
-    <td>Technical support, digital infrastructure and IT management.</td>
+    <td width="20%" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/globe.svg?color=%23C56B16" width="38" alt="Web Development"/>
+      <br/><br/>
+      <b>Web Development</b>
+      <br/><br/>
+      <sub>Websites, CMS and responsive design.</sub>
+      <br/><br/>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23C56B16" width="38" alt="Software Development"/>
+      <br/><br/>
+      <b>Software Development</b>
+      <br/><br/>
+      <sub>Custom applications, dashboards and business tools.</sub>
+      <br/><br/>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%23C56B16" width="38" alt="E-commerce"/>
+      <br/><br/>
+      <b>E-commerce</b>
+      <br/><br/>
+      <sub>Online stores and payment solutions.</sub>
+      <br/><br/>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/workflow.svg?color=%23C56B16" width="38" alt="Systems Integration"/>
+      <br/><br/>
+      <b>Systems Integration</b>
+      <br/><br/>
+      <sub>REST APIs, databases and process automation.</sub>
+      <br/><br/>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/monitor.svg?color=%23C56B16" width="38" alt="IT Solutions"/>
+      <br/><br/>
+      <b>IT Solutions</b>
+      <br/><br/>
+      <sub>Technical support, infrastructure and IT management.</sub>
+      <br/><br/>
+    </td>
   </tr>
 </table>
 
----
+<br></br>
 
 ## Tech stack
 
@@ -71,8 +97,8 @@ My work is focused on websites, custom software and digital solutions for busine
 #### Languages & Web Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 </p>
@@ -112,18 +138,73 @@ My work is focused on websites, custom software and digital solutions for busine
   <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel"/>
 </p>
 
----
+<br></br>
+
 
 ## Soluções Kriativas
 
-**Founder & Developer** · Portugal
+**Founder & Developer**
 
 Soluções Kriativas is my professional project, focused on web development, software and digital solutions for businesses and organisations.
 
-- Website development
-- E-commerce solutions
-- Custom software
-- Website maintenance
-- Domains and hosting
-- Professional email solutions
-- IT support
+<table width="100%">
+  <tr>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/globe.svg?color=%23C56B16" width="38" alt="Website Development"/>
+      <br/><br/>
+      <b>Website<br/>Development</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%23C56B16" width="38" alt="E-commerce"/>
+      <br/><br/>
+      <b>E&#8209;commerce<br/>Solutions</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23C56B16" width="38" alt="Custom Software"/>
+      <br/><br/>
+      <b>Custom<br/>Software</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/settings.svg?color=%23C56B16" width="38" alt="Website Maintenance"/>
+      <br/><br/>
+      <b>Website<br/>Maintenance</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/server.svg?color=%23C56B16" width="38" alt="Domains and Hosting"/>
+      <br/><br/>
+      <b>Domains<br/>&amp;&nbsp;Hosting</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/mail.svg?color=%23C56B16" width="38" alt="Professional Email"/>
+      <br/><br/>
+      <b>Professional<br/>Email</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/headset.svg?color=%23C56B16" width="38" alt="IT Support"/>
+      <br/><br/>
+      <b>IT<br/>Support</b>
+      <br/><br/>
+    </td>
+    <td width="150" align="center" valign="top">
+      <br/>
+      <img src="https://api.iconify.design/lucide/share-2.svg?color=%23C56B16" width="38" alt="Social Media"/>
+      <br/><br/>
+      <b>Social<br/>Media</b>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
